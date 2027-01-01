@@ -8,7 +8,7 @@ Give it a query and get data back. There is no schema to write and no random str
 - **A real entity graph.** `user(id: 5)` is the same person wherever it appears. Lists page consistently (`first`/`after`, `offset`/`limit`, `page`), Relay connections are inferred from the query, unions and interfaces work.
 - **Coherent records.** Names, usernames and emails agree; `createdAt <= updatedAt <= anchorDate`; `total = subtotal + tax`; `commentCount` equals the size of `comments`.
 - **Overrides when heuristics are wrong.** Inline directives (`@count`, `@pick`, `@pattern`, ...) or a side-car spec keyed by path, with documented precedence.
-- **Library only.** ESM, TypeScript types, Node >= 22 and browsers. `graphql` is the only runtime dependency. No network, no clock, no `Math.random`.
+- **Library only.** ESM, TypeScript types, Node >= 26 and browsers. `graphql` is the only runtime dependency. No network, no clock, no `Math.random`.
 
 > Status: pre-1.0 (0.x). Output can still change between minor versions; see [STABILITY.md](STABILITY.md) for what will be frozen at 1.0.0.
 

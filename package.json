@@ -1,6 +1,6 @@
 {
   "name": "@johnhenry/graceholder",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Consistently repeatable generated data, in any shape you want, from a GraphQL query.",
   "keywords": [
     "graphql",
@@ -78,7 +78,7 @@
   "author": "John Henry",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=26.0.0"
   },
   "publishConfig": {
     "access": "public"
@@ -88,7 +88,7 @@
   },
   "devDependencies": {
     "@apollo/client": "^4.3.5",
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.0.0",
     "@urql/core": "^6.0.3",
     "esbuild": "^0.28.2",
     "fast-check": "^4.10.2",

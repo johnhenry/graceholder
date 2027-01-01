@@ -29,7 +29,7 @@ jobs:
       id-token: write # npm provenance
     uses: johnhenry/workflows/.github/workflows/npm-publish.yml@v1
     with:
-      node-version: "22"
+      node-version: "26"
       gate-commands: |
         npm run lint
         npm run typecheck
